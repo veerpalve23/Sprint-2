@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Todo App Automation Suite">
+  <listeners>
+    <listener class-name="com.todo.tests.TestListener"/>
+  </listeners>
+  <test name="Todo Regression Tests">
+    <classes>
+      <class name="com.todo.tests.AddTodoTest"/>
+      <class name="com.todo.tests.CompleteTodoTest"/>
+      <class name="com.todo.tests.EditDeleteTodoTest"/>
+      <class name="com.todo.tests.FilterTest"/>
+      <class name="com.todo.tests.TodoDataProviderTest"/>
+      <class name="com.todo.tests.TodoEndToEndTest"/>
+    </classes>
+  </test>
+</suite>

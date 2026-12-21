@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Todo_App_Automation_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Todo App Automation Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Todo_App_Automation_Suite" class="navigator-link ">
+                    <span>C:\Users\shreya\eclipse-workspace\TodoAppAutomation\src\main\resources\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Todo_App_Automation_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Todo_App_Automation_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Todo_App_Automation_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Todo_App_Automation_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Todo_App_Automation_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Todo_App_Automation_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">20 methods,   20 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Todo_App_Automation_Suite" class="hide-methods passed suite-Todo_App_Automation_Suite"> (hide)</a> <!-- hide-methods passed suite-Todo_App_Automation_Suite -->
+                      <a href="#" panel-name="suite-Todo_App_Automation_Suite" class="show-methods passed suite-Todo_App_Automation_Suite"> (show)</a> <!-- show-methods passed suite-Todo_App_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Todo_App_Automation_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.AddTodoTest" class="method navigator-link" hash-for-method="addEmptyTodo">addEmptyTodo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.AddTodoTest" class="method navigator-link" hash-for-method="addMultipleTodos">addMultipleTodos</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.AddTodoTest" class="method navigator-link" hash-for-method="addSingleTodo">addSingleTodo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.TodoDataProviderTest" class="method navigator-link" hash-for-method="addTodoWithData(Call 9876543210)">addTodoWithData(Call 9876543210)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.TodoDataProviderTest" class="method navigator-link" hash-for-method="addTodoWithData(Learn TestNG)">addTodoWithData(Learn TestNG)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.TodoDataProviderTest" class="method navigator-link" hash-for-method="addTodoWithData(A very long todo item to check that long text is accepted properly)">addTodoWithData(A very long todo item to check that long text is accepted properly)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.TodoDataProviderTest" class="method navigator-link" hash-for-method="addTodoWithData(Buy milk)">addTodoWithData(Buy milk)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.TodoDataProviderTest" class="method navigator-link" hash-for-method="addTodoWithData(Special chars !@#$%)">addTodoWithData(Special chars !@#$%)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.FilterTest" class="method navigator-link" hash-for-method="clearCompleted">clearCompleted</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.TodoEndToEndTest" class="method navigator-link" hash-for-method="completeTodoFlow">completeTodoFlow</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.EditDeleteTodoTest" class="method navigator-link" hash-for-method="deleteOneOfMany">deleteOneOfMany</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.EditDeleteTodoTest" class="method navigator-link" hash-for-method="deleteTodo">deleteTodo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.EditDeleteTodoTest" class="method navigator-link" hash-for-method="editTodo">editTodo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.FilterTest" class="method navigator-link" hash-for-method="filterActive">filterActive</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.FilterTest" class="method navigator-link" hash-for-method="filterAll">filterAll</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.FilterTest" class="method navigator-link" hash-for-method="filterCompleted">filterCompleted</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.CompleteTodoTest" class="method navigator-link" hash-for-method="markTodoComplete">markTodoComplete</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.FilterTest" class="method navigator-link" hash-for-method="toggleAll">toggleAll</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.CompleteTodoTest" class="method navigator-link" hash-for-method="unCompleteTodo">unCompleteTodo</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Todo_App_Automation_Suite" title="com.todo.tests.CompleteTodoTest" class="method navigator-link" hash-for-method="verifyItemsLeftCounter">verifyItemsLeftCounter</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Todo_App_Automation_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Todo_App_Automation_Suite" class="panel Todo_App_Automation_Suite">
+          <div class="suite-Todo_App_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.todo.tests.TodoDataProviderTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addTodoWithData(Call 9876543210)">
+                  </a> <!-- addTodoWithData(Call 9876543210) -->
+                  <span class="method-name">addTodoWithData</span>
+                  <span class="parameters">(Call 9876543210)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addTodoWithData(Learn TestNG)">
+                  </a> <!-- addTodoWithData(Learn TestNG) -->
+                  <span class="method-name">addTodoWithData</span>
+                  <span class="parameters">(Learn TestNG)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addTodoWithData(A very long todo item to check that long text is accepted properly)">
+                  </a> <!-- addTodoWithData(A very long todo item to check that long text is accepted properly) -->
+                  <span class="method-name">addTodoWithData</span>
+                  <span class="parameters">(A very long todo item to check that long text is accepted properly)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addTodoWithData(Buy milk)">
+                  </a> <!-- addTodoWithData(Buy milk) -->
+                  <span class="method-name">addTodoWithData</span>
+                  <span class="parameters">(Buy milk)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addTodoWithData(Special chars !@#$%)">
+                  </a> <!-- addTodoWithData(Special chars !@#$%) -->
+                  <span class="method-name">addTodoWithData</span>
+                  <span class="parameters">(Special chars !@#$%)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Todo_App_Automation_Suite-class-passed -->
+          <div class="suite-Todo_App_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.todo.tests.TodoEndToEndTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="completeTodoFlow">
+                  </a> <!-- completeTodoFlow -->
+                  <span class="method-name">completeTodoFlow</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Todo_App_Automation_Suite-class-passed -->
+          <div class="suite-Todo_App_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.todo.tests.CompleteTodoTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="markTodoComplete">
+                  </a> <!-- markTodoComplete -->
+                  <span class="method-name">markTodoComplete</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="unCompleteTodo">
+                  </a> <!-- unCompleteTodo -->
+                  <span class="method-name">unCompleteTodo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyItemsLeftCounter">
+                  </a> <!-- verifyItemsLeftCounter -->
+                  <span class="method-name">verifyItemsLeftCounter</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Todo_App_Automation_Suite-class-passed -->
+          <div class="suite-Todo_App_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.todo.tests.EditDeleteTodoTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteOneOfMany">
+                  </a> <!-- deleteOneOfMany -->
+                  <span class="method-name">deleteOneOfMany</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteTodo">
+                  </a> <!-- deleteTodo -->
+                  <span class="method-name">deleteTodo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="editTodo">
+                  </a> <!-- editTodo -->
+                  <span class="method-name">editTodo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Todo_App_Automation_Suite-class-passed -->
+          <div class="suite-Todo_App_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.todo.tests.AddTodoTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addEmptyTodo">
+                  </a> <!-- addEmptyTodo -->
+                  <span class="method-name">addEmptyTodo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addMultipleTodos">
+                  </a> <!-- addMultipleTodos -->
+                  <span class="method-name">addMultipleTodos</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="addSingleTodo">
+                  </a> <!-- addSingleTodo -->
+                  <span class="method-name">addSingleTodo</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Todo_App_Automation_Suite-class-passed -->
+          <div class="suite-Todo_App_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.todo.tests.FilterTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="clearCompleted">
+                  </a> <!-- clearCompleted -->
+                  <span class="method-name">clearCompleted</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="filterActive">
+                  </a> <!-- filterActive -->
+                  <span class="method-name">filterActive</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="filterAll">
+                  </a> <!-- filterAll -->
+                  <span class="method-name">filterAll</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="filterCompleted">
+                  </a> <!-- filterCompleted -->
+                  <span class="method-name">filterCompleted</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="toggleAll">
+                  </a> <!-- toggleAll -->
+                  <span class="method-name">toggleAll</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Todo_App_Automation_Suite-class-passed -->
+        </div> <!-- panel Todo_App_Automation_Suite -->
+        <div panel-name="test-xml-Todo_App_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\shreya\eclipse-workspace\TodoAppAutomation\src\main\resources\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Todo App Automation Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;com.todo.tests.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Todo Regression Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.todo.tests.AddTodoTest&quot;/&gt;
+      &lt;class name=&quot;com.todo.tests.CompleteTodoTest&quot;/&gt;
+      &lt;class name=&quot;com.todo.tests.EditDeleteTodoTest&quot;/&gt;
+      &lt;class name=&quot;com.todo.tests.FilterTest&quot;/&gt;
+      &lt;class name=&quot;com.todo.tests.TodoDataProviderTest&quot;/&gt;
+      &lt;class name=&quot;com.todo.tests.TodoEndToEndTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Todo Regression Tests --&gt;
+&lt;/suite&gt; &lt;!-- Todo App Automation Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Todo_App_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Todo App Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Todo Regression Tests (6 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Todo_App_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Todo App Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Todo_App_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Todo App Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Todo_App_Automation_Suite');
+function tableData_Todo_App_Automation_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(20);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'completeTodoFlow')
+data.setCell(0, 2, 'com.todo.tests.TodoEndToEndTest')
+data.setCell(0, 3, 7465);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'deleteTodo')
+data.setCell(1, 2, 'com.todo.tests.EditDeleteTodoTest')
+data.setCell(1, 3, 5659);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'addEmptyTodo')
+data.setCell(2, 2, 'com.todo.tests.AddTodoTest')
+data.setCell(2, 3, 5179);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'filterAll')
+data.setCell(3, 2, 'com.todo.tests.FilterTest')
+data.setCell(3, 3, 1335);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'clearCompleted')
+data.setCell(4, 2, 'com.todo.tests.FilterTest')
+data.setCell(4, 3, 1073);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'filterActive')
+data.setCell(5, 2, 'com.todo.tests.FilterTest')
+data.setCell(5, 3, 1045);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'filterCompleted')
+data.setCell(6, 2, 'com.todo.tests.FilterTest')
+data.setCell(6, 3, 960);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyItemsLeftCounter')
+data.setCell(7, 2, 'com.todo.tests.CompleteTodoTest')
+data.setCell(7, 3, 954);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'editTodo')
+data.setCell(8, 2, 'com.todo.tests.EditDeleteTodoTest')
+data.setCell(8, 3, 947);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'unCompleteTodo')
+data.setCell(9, 2, 'com.todo.tests.CompleteTodoTest')
+data.setCell(9, 3, 784);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'toggleAll')
+data.setCell(10, 2, 'com.todo.tests.FilterTest')
+data.setCell(10, 3, 672);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'deleteOneOfMany')
+data.setCell(11, 2, 'com.todo.tests.EditDeleteTodoTest')
+data.setCell(11, 3, 556);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'addMultipleTodos')
+data.setCell(12, 2, 'com.todo.tests.AddTodoTest')
+data.setCell(12, 3, 524);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'addTodoWithData')
+data.setCell(13, 2, 'com.todo.tests.TodoDataProviderTest')
+data.setCell(13, 3, 409);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'addTodoWithData')
+data.setCell(14, 2, 'com.todo.tests.TodoDataProviderTest')
+data.setCell(14, 3, 337);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'addTodoWithData')
+data.setCell(15, 2, 'com.todo.tests.TodoDataProviderTest')
+data.setCell(15, 3, 322);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'markTodoComplete')
+data.setCell(16, 2, 'com.todo.tests.CompleteTodoTest')
+data.setCell(16, 3, 308);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'addTodoWithData')
+data.setCell(17, 2, 'com.todo.tests.TodoDataProviderTest')
+data.setCell(17, 3, 297);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'addTodoWithData')
+data.setCell(18, 2, 'com.todo.tests.TodoDataProviderTest')
+data.setCell(18, 3, 286);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'addSingleTodo')
+data.setCell(19, 2, 'com.todo.tests.AddTodoTest')
+data.setCell(19, 3, 257);
+window.suiteTableData['Todo_App_Automation_Suite']= { tableData: data, tableDiv: 'times-div-Todo_App_Automation_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 29 seconds</span>
+              <div id="times-div-Todo_App_Automation_Suite">
+              </div> <!-- times-div-Todo_App_Automation_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Todo_App_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Todo App Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Todo_App_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Todo_App_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.todo.tests.AddTodoTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addSingleTodo</span>
+                <span class="method-start">8851 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">9122 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">9418 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addMultipleTodos</span>
+                <span class="method-start">11592 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">12121 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">12609 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addEmptyTodo</span>
+                <span class="method-start">15023 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">20206 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.todo.tests.CompleteTodoTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">20491 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">markTodoComplete</span>
+                <span class="method-start">22671 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">22982 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">23165 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyItemsLeftCounter</span>
+                <span class="method-start">25212 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">26169 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">26588 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">unCompleteTodo</span>
+                <span class="method-start">28935 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">29730 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.todo.tests.EditDeleteTodoTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">30105 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">editTodo</span>
+                <span class="method-start">32554 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">33503 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">33831 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">deleteTodo</span>
+                <span class="method-start">35982 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">41644 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">41896 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">deleteOneOfMany</span>
+                <span class="method-start">43997 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">44555 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.todo.tests.FilterTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">44772 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">filterActive</span>
+                <span class="method-start">47536 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">48586 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">48873 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">filterCompleted</span>
+                <span class="method-start">51088 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">52050 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">52332 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">filterAll</span>
+                <span class="method-start">54495 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">55833 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">56328 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">clearCompleted</span>
+                <span class="method-start">58239 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">59317 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">59637 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">toggleAll</span>
+                <span class="method-start">61481 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">62164 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.todo.tests.TodoDataProviderTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">62521 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addTodoWithData(Buy milk)</span>
+                <span class="method-start">64354 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">64681 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">65021 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addTodoWithData(Learn TestNG)</span>
+                <span class="method-start">67143 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">67431 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">68097 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addTodoWithData(Call 9876543210)</span>
+                <span class="method-start">70216 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">70515 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">71197 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addTodoWithData(Special chars !@#$%)</span>
+                <span class="method-start">73000 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">73339 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">73679 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addTodoWithData(A very long todo item to check that long text is accepted properly)</span>
+                <span class="method-start">76005 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">76417 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.todo.tests.TodoEndToEndTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">76823 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">completeTodoFlow</span>
+                <span class="method-start">79075 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">86542 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
